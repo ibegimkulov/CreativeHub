@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeHub — Креативные услуги: брендинг, веб‑дизайн, картины на заказ</title>
+    <meta name="description" content="CreativeHub — креативные услуги для бизнеса и дома: брендинг, веб‑дизайн, картины на заказ, настенная роспись, мастер‑классы. Цены, портфолио, отзывы, контакты.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-palette"></i>
+                <span>CreativeHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#pricing">Цены</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="gradient-text">Креативные услуги для бизнеса и дома</h1>
+                <p>Брендинг, веб‑дизайн, картины на заказ, настенная роспись и мастер‑классы. Помогаем выделиться, рассказать историю и вдохновить ваших клиентов.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn-primary">Смотреть услуги</a>
+                    <a href="#contact" class="btn-secondary">Получить консультацию</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-elements">
+                    <div class="floating-card" style="--delay: 0s">
+                        <i class="fas fa-paint-brush"></i>
+                        <span>Картины на заказ</span>
+                    </div>
+                    <div class="floating-card" style="--delay: 1s">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Веб‑дизайн</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши услуги</h2>
+                <p>Комплексные решения для бизнеса и частных клиентов. Один из главных направлений — картины на заказ.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Картины на заказ -->
+                 <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Картины на заказ</h3>
+                    <p>Портреты, пейзажи, абстракция. Масло, акрил, акварель или цифровая иллюстрация под ваш интерьер.</p>
+                    <ul class="service-features">
+                        <li>Портреты по фото</li>
+                        <li>Пейзажи и городской скетч</li>
+                        <li>Абстракция под интерьер</li>
+                        <li>Оформление и багет</li>
+                    </ul>
+                 </div>
+                 <!-- Брендинг -->
+                  <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3>Брендинг</h3>
+                    <p>Айдентика, логотип, фирменный стиль, носители и гайдлайны для последовательной коммуникации бренда.</p>
+                    <ul class="service-features">
+                        <li>Логотип и фирменный стиль</li>
+                    </ul>
+                  </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты (внешние сайты) -->
+    <section id="projects" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши проекты</h2>
+                <p>Отдельные сайты под ключ для разных направлений</p>
+            </div>
+            <div class="services-grid">
+                <a class="service-card" href="indexart.html" target="_blank" rel="noopener">
+                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>ArtStudio — картины на заказ</h3>
+                    <p>Портреты, пейзажи, абстракция. Сайт с портфолио, ценами и формой заказа.</p>
+                    <ul class="service-features">
+                        <li>Онлайн‑заявка</li>
+                        <li>Цены и форматы</li>
+                        <li>FAQ по картинам</li>
+                        <li>Галерея работ</li>
+                    </ul>
+                </a>
+                <a class="service-card" href="/portfolio/index.html" target="_blank" rel="noopener">
+                    <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Портфолио проектов</h3>
+                    <p>Отдельный сайт с кейсами и подробными описаниями работ.</p>
+                    <ul class="service-features">
+                        <li>Кейсы по брендингу</li>
+                        <li>UI/UX и веб</li>
+                        <li>Процессы и метрики</li>
+                        <li>Отзывы клиентов</li>
+                    </ul>
+                </a>
+                <a class="service-card" href="/Mercado/startup-landing/index.html" target="_blank" rel="noopener">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Startup Landing</h3>
+                    <p>Пример посадочной страницы для технологического проекта.</p>
+                    <ul class="service-features">
+                        <li>Современный UI</li>
+                        <li>Анимации и эффекты</li>
+                        <li>Адаптивность</li>
+                        <li>Быстрый запуск</li>
+                    </ul>
+                </a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

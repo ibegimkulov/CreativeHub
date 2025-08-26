@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtStudio - Художественная мастерская</title>
+    <link rel="stylesheet" href="art.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Фоновые мазки кисти -->
+    <div class="brush-strokes">
+        <div class="brush-stroke stroke-1"></div>
+        <div class="brush-stroke stroke-2"></div>
+        <div class="brush-stroke stroke-3"></div>
+        <div class="brush-stroke stroke-4"></div>
+        <div class="brush-stroke stroke-5"></div>
+    </div>
+
+    <!-- Плавающая палитра цветов -->
+    <div class="floating-palette">
+        <div class="palette-color" style="--color: #ff6b6b"></div>
+        <div class="palette-color" style="--color: #4ecdc4"></div>
+        <div class="palette-color" style="--color: #45b7d1"></div>
+        <div class="palette-color" style="--color: #96ceb4"></div>
+        <div class="palette-color" style="--color: #feca57"></div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-palette"></i>
+                <span>ArtStudio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#artists">Художники</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="brush-text">Творчество</span>
+                    <span class="brush-text">Без</span>
+                    <span class="brush-text">Границ</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Добро пожаловать в мир искусства, где каждый мазок рождает новую историю. 
+                    Мы создаем не просто картины - мы создаем эмоции.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#gallery" class="btn btn-primary">
+                        <i class="fas fa-paint-brush"></i>
+                        Смотреть работы
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i>
+                        Заказать картину
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="canvas-container">
+                    <div class="canvas-frame">
+                        <div class="paint-splatter splatter-1"></div>
+                        <div class="paint-splatter splatter-2"></div>
+                        <div class="paint-splatter splatter-3"></div>
+                        <div class="brush-tool">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Секция галереи -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="brush-text">Наши</span> Работы
+            </h2>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="portrait">Портреты</button>
+                <button class="filter-btn" data-filter="landscape">Пейзажи</button>
+                <button class="filter-btn" data-filter="abstract">Абстракция</button>
+                <button class="filter-btn" data-filter="modern">Современное</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="portrait">
+                    <div class="artwork">
+                        <div class="artwork-image" style="background: linear-gradient(45deg, #ff6b6b, #feca57)"></div>
+                        <div class="artwork-overlay">
+                            <h3>Душа города</h3>
+                            <p>Масло на холсте</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="landscape">
+                    <div class="artwork">
+                        <div class="artwork-image" style="background: linear-gradient(45deg, #4ecdc4, #45b7d1)"></div>
+                        <div class="artwork-overlay">
+                            <h3>Горные вершины</h3>
+                            <p>Акварель</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="abstract">
+                    <div class="artwork">
+                        <div class="artwork-image" style="background: linear-gradient(45deg, #96ceb4, #feca57)"></div>
+                        <div class="artwork-overlay">
+                            <h3>Эмоции</h3>
+                            <p>Смешанная техника</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="modern">
+                    <div class="artwork">
+                        <div class="artwork-image" style="background: linear-gradient(45deg, #ff6b6b, #4ecdc4)"></div>
+                        <div class="artwork-overlay">
+                            <h3>Будущее</h3>
+                            <p>Цифровое искусство</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <div class="artwork">
+                        <div class="artwork-image" style="background: linear-gradient(45deg, #45b7d1, #96ceb4)"></div>
+                        <div class="artwork-overlay">
+                            <h3>Внутренний мир</h3>
+                            <p>Пастель</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="landscape">
+                    <div class="artwork">
+                        <div class="artwork-image" style="background: linear-gradient(45deg, #feca57, #ff6b6b)"></div>
+                        <div class="artwork-overlay">
+                            <h3>Морской бриз</h3>
+                            <p>Масло на холсте</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция услуг -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="brush-text">Что</span> Мы Создаем
+            </h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Портреты</h3>
+                    <p>Индивидуальные портреты в любой технике - от классического реализма до современного экспрессионизма</p>
+                    <div class="service-brush"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Пейзажи</h3>
+                    <p>Захватывающие пейзажи, передающие красоту природы и эмоции художника</p>
+                    <div class="service-brush"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Абстракция</h3>
+                    <p>Современные абстрактные композиции, выражающие внутренние переживания</p>
+                    <div class="service-brush"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Интерьер</h3>
+                    <p>Картины для интерьера, создающие особую атмосферу в вашем доме</p>
+                    <div class="service-brush"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция художников -->
+    <section id="artists" class="artists">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="brush-text">Наши</span> Мастера
+            </h2>
+            <div class="artists-grid">
+                <div class="artist-card">
+                    <div class="artist-avatar">
+                        <div class="avatar-paint"></div>
+                    </div>
+                    <h3>Анна Петрова</h3>
+                    <p class="artist-specialty">Портретист</p>
+                    <p class="artist-description">Специализируется на создании эмоциональных портретов, передающих внутренний мир человека</p>
+                    <div class="artist-brushes">
+                        <div class="brush"></div>
+                        <div class="brush"></div>
+                        <div class="brush"></div>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-avatar">
+                        <div class="avatar-paint"></div>
+                    </div>
+                    <h3>Михаил Соколов</h3>
+                    <p class="artist-specialty">Пейзажист</p>
+                    <p class="artist-description">Создает атмосферные пейзажи, наполненные светом и настроением</p>
+                    <div class="artist-brushes">
+                        <div class="brush"></div>
+                        <div class="brush"></div>
+                        <div class="brush"></div>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-avatar">
+                        <div class="avatar-paint"></div>
+                    </div>
+                    <h3>Елена Воробьева</h3>
+                    <p class="artist-specialty">Абстракционист</p>
+                    <p class="artist-description">Экспериментирует с формами и цветом, создавая уникальные композиции</p>
+                    <div class="artist-brushes">
+                        <div class="brush"></div>
+                        <div class="brush"></div>
+                        <div class="brush"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция контактов -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="brush-text">Свяжитесь</span> С Нами
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>ул. Творческая, 15<br>Москва, Россия</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (495) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@artstudio.ru</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <div class="form-brush"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                        <div class="form-brush"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Расскажите о вашем проекте" rows="5" required></textarea>
+                        <div class="form-brush"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Отправить
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-palette"></i>
+                    <span>ArtStudio</span>
+                </div>
+                <p>Создаем искусство, которое трогает сердца</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="art.js"></script>
+</body>
+</html>
